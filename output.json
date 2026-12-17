@@ -1,41 +1,69 @@
 {
-  "last_updated": "2026-12-15 02:59 UTC",
+  "last_updated": "2026-12-17 13:55 UTC",
   "themes": {
     "AI in Education & Learning": [
       {
-        "title": "The promise\u2013threat paradox of conversational AI in arts education: How AI identity threat and AI career anxiety shape the intention\u2013use relationship",
-        "url": "https://link.springer.com/article/10.1007/s10639-026-14179-7",
-        "source": "Education and Information Technologies",
-        "date": "2026-12-09",
-        "description": "<p>Conversational AI (C-AI) is increasingly integrated into arts education, yet how distinct interaction evaluations relate to behavioral intention, and how career-related concerns qualify its association with self-reported use, remains insufficiently understood. Integrating task\u2013technology fit (TTF"
+        "title": "Form the Mind First, Then Use the Tool",
+        "url": "https://www.educationnext.org/form-the-mind-first-then-use-the-tool-florida-rules-ai-school/",
+        "source": "Education Next",
+        "date": "2026-12-16",
+        "description": "<p>Florida\u2019s rules for AI use in school count on educators\u2019 practiced habits of mind guiding the intellectual formation of students</p>\n<p>The post <a href=\"https://www.educationnext.org/form-the-mind-first-then-use-the-tool-florida-rules-ai-school/\">Form the Mind First, Then Use the Tool</a> appear"
       },
       {
-        "title": "\ud83d\udd2e Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
-        "url": "https://www.exponentialview.co/p/ev-614",
-        "source": "Azeem Azhar (Exponential View)",
-        "date": "2026-12-13",
-        "description": "Your Sunday briefing on AI and the exponential age"
+        "title": "Effects of AI-supported reflection on metacognitive bias and learning performance across cognitive levels in a narrative educational game",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00649-y",
+        "source": "Int Journal of Educational Technology in Higher Education",
+        "date": "2026-12-17",
+        "description": "<p>In narrative educational games, successful game progress may be mistaken for evidence of knowledge mastery. Reflection scaffolds may help learners more accurately assess their mastery of the learning content and promote learning, but their benefits may depend on whether support is made response-c"
       },
       {
-        "title": "\ud83d\udd2e What would it take for orbital data centers to compete with Earth?",
-        "url": "https://www.exponentialview.co/p/orbital-data-centers-deep-dive",
-        "source": "Azeem Azhar (Exponential View)",
-        "date": "2026-12-09",
-        "description": "What will it take for orbit to be cheap enough to matter, and who wins?"
+        "title": "Accounting for GenAI: mandatory declarations and the attribution of academic authorship in higher education",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00654-1",
+        "source": "Int Journal of Educational Technology in Higher Education",
+        "date": "2026-12-16",
+        "description": "<p>Universities increasingly require students to disclose generative artificial intelligence (GenAI) use in assessed work, creating an institutional problem of authorship attribution: when technological participation cannot be inferred from the submitted artifact, students must explain why the work "
       },
       {
-        "title": "Education Dept. Uses AI to Review Civil Rights Complaints",
-        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Education Dept. Uses AI to Review Civil Rights Complaints\n\n              \n\n\n      \njessica.blake@\u2026\n\nMon, 12/14/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Jessica Blake\n              \n      \n<span>Education Dept. Uses AI to Review Civil Rights Complaints</span>\n\n            <div clas"
+        "title": "Providing schools and parents controls for AI products",
+        "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+        "source": "Google Education Blog",
+        "date": "2026-12-16",
+        "description": "We\u2019ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students."
       },
       {
-        "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
-        "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+        "title": "Claude Duet, Skydive and the path to an AI Operating System",
+        "url": "https://www.ai-supremacy.com/p/claude-duet-skydive-and-the-ai-native-operating-system-her-2026",
+        "source": "Michael Spencer (AI Supremacy)",
+        "date": "2026-12-15",
+        "description": "The scaffolding of how an AI OS might work is coming into shape. You ready to dive in? Brief impressions and guide."
+      },
+      {
+        "title": "Making data security an advantage in the AI era",
+        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-16",
+        "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m"
+      },
+      {
+        "title": "The Download: Teaching robots to move and the AI clone economy",
+        "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+        "source": "MIT Technology Review",
+        "date": "2026-12-15",
+        "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti"
+      },
+      {
+        "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+        "url": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
         "source": "EdSurge",
-        "date": "2026-12-14",
-        "description": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry."
+        "date": "2026-12-16",
+        "description": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ..."
+      },
+      {
+        "title": "What AI Can\u2019t Measure: Building Belonging in a New Kind of School",
+        "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+        "source": "EdSurge",
+        "date": "2026-12-16",
+        "description": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency."
       },
       {
         "title": "Parents Who Distrust AI in Classrooms Have a Point. Here\u2019s the Bar Edtech Should Clear.",
@@ -52,11 +80,53 @@
         "description": "Artificial intelligence should raise the bar for professional development, not replace it."
       },
       {
-        "title": "How AI Can Help Students Improve Their Own Thinking",
-        "url": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
-        "source": "EdSurge",
-        "date": "2026-12-09",
-        "description": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them."
+        "title": "Recruiting students for what? AI, the future of work, and the degrees universities need to offer",
+        "url": "https://monitor.icef.com/2026/12/recruiting-students-for-what-ai-the-future-of-work-and-the-degrees-universities-need-to-offer/",
+        "source": "ICEF Monitor",
+        "date": "2026-12-15",
+        "description": "<p>The following is a guest post contributed by Anthony Owen. We may be asking the wrong questions about AI\u2028\u2028 Much of the discussion about AI in international education has focused on how universities can use it more effectively. Can it improve lead generation? Can chatbots handle enquiries faster? "
+      },
+      {
+        "title": "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education",
+        "url": "https://arxiv.org/abs/2612.22620v1",
+        "source": "arXiv",
+        "date": "2026-12-14",
+        "description": "Commercial large language model (LLM) products provide learning modes that use questioning and staged explanations to support learning, but their contribution to students' independent understanding remains unclear. We examined Gemini's Guided Learning in two classroom studies, each with 54 students "
+      },
+      {
+        "title": "ECHO-AI: An RTMS-Powered Multimodal In-Meeting Assistant with RAG and Vision-Language Grounding for Clinical Tele-Education",
+        "url": "https://arxiv.org/abs/2612.21374v1",
+        "source": "arXiv",
+        "date": "2026-12-14",
+        "description": "Project ECHO (Extension for Community Healthcare Outcomes) connects specialists with community clinicians through case-based tele-education. During a live session on medications for opioid use disorder (MOUD), for example, participants may need to clarify a shared slide, recall a facilitator's earli"
+      },
+      {
+        "title": "Predicting the Multidimensional Impact of Generative AI in Education: Integrating Computational, Educational and Viability Benchmarks",
+        "url": "https://arxiv.org/abs/2612.21076v1",
+        "source": "arXiv",
+        "date": "2026-12-13",
+        "description": "While educational evaluation has a longstanding scientific tradition, the integration of generative artificial intelligence (GenAI) into educational technology (EdTech) introduces new measurement uncertainties concerning the relationships between computational capabilities, pedagogical behaviour and"
+      },
+      {
+        "title": "Power System Education in the AI Era: An Interactive and Personalized Learning Platform",
+        "url": "https://arxiv.org/abs/2612.20427v1",
+        "source": "arXiv",
+        "date": "2026-12-13",
+        "description": "Artificial intelligence (AI) is changing how power system engineering is taught and learned. Beyond reading static textbooks and slides, students can now absorb a concept by interacting with it and receive help as soon as a question arises. This paper presents an interactive and personalized learnin"
+      },
+      {
+        "title": "From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials",
+        "url": "https://arxiv.org/abs/2612.20010v1",
+        "source": "arXiv",
+        "date": "2026-12-12",
+        "description": "Every child deserves an education that enables them to learn, participate, and thrive; for students with disabilities in particular, personalization is not an optional preference but a fundamental necessity. While an Individualized Education Program (IEP) records each student's needs, manually prepa"
+      },
+      {
+        "title": "LLM Agents for Clinical Communication Training: Voice-Based Patient Simulation and OSCE-Style Assessment",
+        "url": "https://arxiv.org/abs/2612.20856v1",
+        "source": "arXiv",
+        "date": "2026-12-13",
+        "description": "Difficult clinical conversations require clinicians to attend to patients' emotions, personal circumstances, and concerns while explaining medical information. Clinical communication training has traditionally used human standardized patients to rehearse these encounters. Advances in generative arti"
       },
       {
         "title": "Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers",
@@ -66,27 +136,41 @@
         "description": "Newcomers to digital technology, particularly older adults, stand to benefit from AI assistance as they navigate new devices and services. For newcomers, even formulating a question that appropriately addresses their concerns is far from easy; the questions that they ask can be vague or misdirected,"
       },
       {
-        "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
-        "url": "https://arxiv.org/abs/2612.14193v1",
+        "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+        "url": "https://arxiv.org/abs/2612.20965v1",
         "source": "arXiv",
-        "date": "2026-12-09",
-        "description": "Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self-correct their reasoning, without giving direct answers. These tutors are typically trained with supervised learning and reinforcement learning against a "
-      },
-      {
-        "title": "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?",
-        "url": "https://arxiv.org/abs/2612.14610v1",
-        "source": "arXiv",
-        "date": "2026-12-09",
-        "description": "Many students' blind trust in generative AI has raised concerns about over-reliance and cognitive offloading in AI-assisted learning. This study distinguishes between destructive trust and critical trust. Destructive trust refers to trusting AI primarily for its convenience, efficiency, or apparent "
+        "date": "2026-12-13",
+        "description": "As generative AI increasingly supports code generation, problem formulation and formal specification remain essential skills in programming education, yet general-purpose model responses may bypass these foundational stages of problem solving. This study evaluated whether local, parameter-efficient "
       }
     ],
     "Assessment & Credentialing": [
+      {
+        "title": "The Top 10 Education Next Blog Posts of 2026",
+        "url": "https://www.educationnext.org/top-10-education-next-blog-posts-2026/",
+        "source": "Education Next",
+        "date": "2026-12-16",
+        "description": "<p>Declining rigor in Advanced Placement testing, uncertainty about the future of learning with AI, draw readers\u2019 interest</p>\n<p>The post <a href=\"https://www.educationnext.org/top-10-education-next-blog-posts-2026/\">The Top 10 &lt;em&gt;Education Next&lt;/em&gt; Blog Posts of 2026</a> appeared fir"
+      },
       {
         "title": "A-level and GCSE exams could feature more multiple choice questions",
         "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
         "source": "The Guardian Education",
         "date": "2026-12-11",
         "description": "<p>England\u2019s exams watchdog says assessments could benefit, but many parents view format as less demanding</p><p>A-level and GCSE exams could make greater use of multiple choice and true-or-false questions in future after being given a thumbs up in research by England\u2019s exams watchdog.</p><p>Researc"
+      },
+      {
+        "title": "SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment",
+        "url": "https://arxiv.org/abs/2612.21973v1",
+        "source": "arXiv",
+        "date": "2026-12-14",
+        "description": "AI Impact Assessment (AIIA) has become central to trustworthy AI governance, yet remains difficult to operationalize at scale. We introduce SCOPE, an LLM-assisted framework for scenario-based AIIA that integrates document reasoning, taxonomy-grounded event generation, simulation, and criteria-based "
+      },
+      {
+        "title": "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
+        "url": "https://arxiv.org/abs/2612.20711v1",
+        "source": "arXiv",
+        "date": "2026-12-13",
+        "description": "With the growing scale and complexity of modern network systems, ensuring cybersecurity has become an increasingly formidable challenge. Penetration testing path planning is a core component of penetration testing, which is the most widely adopted approach for proactively identifying threats and ass"
       }
     ],
     "Future of Work & Skills": [
@@ -98,62 +182,90 @@
         "description": "The humble referral is back in business"
       },
       {
-        "title": "The End of the AI Optimism",
-        "url": "https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism",
-        "source": "Michael Spencer (AI Supremacy)",
-        "date": "2026-12-11",
-        "description": "Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down."
+        "title": "\ud83d\udd2e Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++",
+        "url": "https://www.exponentialview.co/p/ev-614",
+        "source": "Azeem Azhar (Exponential View)",
+        "date": "2026-12-13",
+        "description": "Your Sunday briefing on AI and the exponential age"
       },
       {
-        "title": "Sponsored: Teaching AI With Empathy \u2014 and an Eye on the Future",
-        "url": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+        "title": "College Sports Overhaul Passes the House",
+        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "College Sports Overhaul Passes the House\n\n              \n\n\n      \nKatherine Knott\n\nThu, 12/17/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Jessica Blake\n              \n      \n<span>College Sports Overhaul Passes the House</span>\n\n            <div class=\"field field--name-field-feature"
+      },
+      {
+        "title": "UNC Aims to Decrease Number of Nonresident Freshmen",
+        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "UNC Aims to Decrease Number of Nonresident Freshmen\n\n              \n\n\n      \nJohanna Alonso\n\nThu, 12/17/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Johanna Alonso\n              \n      \n<span>UNC Aims to Decrease Number of Nonresident Freshmen</span>\n\n            <div class=\"field fie"
+      },
+      {
+        "title": "Evaluating Workforce Pell\u2019s First Months",
+        "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "Evaluating Workforce Pell\u2019s First Months\n\n              \n\n\n      \nSara Weissman\n\nThu, 12/17/2026 - 03:00 AM\n\nLawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains.\n  \n    Byline(s)\n          \n              Sara Weissman\n   "
+      },
+      {
+        "title": "More Like a Business?",
+        "url": "https://www.insidehighered.com/opinion/views/2026/12/17/university-governance-and-nvidia-opinion",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "More Like a Business?\n\n              \n\n\n      \nElizabeth Redden\n\nThu, 12/17/2026 - 03:00 AM\n\nThe Nvidia scandal should make us think twice about what works for university governance.\n  \n    Byline(s)\n          \n              Frank Fernandez\n          Neal H. Hutchens\n              \n      \n<span>More"
+      },
+      {
+        "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+        "url": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
         "source": "EdSurge",
-        "date": "2026-12-10",
-        "description": "Sponsored by General Motors. Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness."
-      },
-      {
-        "title": "A glimpse into African students\u2019 approach to study abroad going into 2027",
-        "url": "https://monitor.icef.com/2026/12/a-glimpse-into-african-students-approach-to-study-abroad-going-into-2027/",
-        "source": "ICEF Monitor",
-        "date": "2026-12-10",
-        "description": "<p>QS expects outbound mobility from sub-Saharan Africa to grow by about +5% per year through the rest of the decade, which would see total outbound from the region grow from approximately 800,000 in 2024 to more than a million in 2030. This forecast is contained in QS\u2019s new Student Mobility and Mot"
-      },
-      {
-        "title": "Social media forum Reddit increasingly influential on study abroad decisions",
-        "url": "https://monitor.icef.com/2026/12/social-media-forum-reddit-increasingly-influential-on-study-abroad-decisions/",
-        "source": "ICEF Monitor",
-        "date": "2026-12-10",
-        "description": "<p>Last week, we explored the implications of marketing guru Marty Neumeier\u2019s famous assertion \u2013 \u201cYour brand isn\u2019t what you say it is. It\u2019s what they [other people] say it is.\u201d The idea, which Neumeier explored in his 2003 book The Brand Gap, is especially relevant in the context of one of the faste"
+        "date": "2026-12-14",
+        "description": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry."
       }
     ],
     "Higher Education Policy": [
       {
-        "title": "Trump administration removes American Bar Association as official accreditor of law schools",
-        "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+        "title": "Burnham plans to embed AI across UK public services and economy",
+        "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
         "source": "The Guardian Education",
-        "date": "2026-12-10",
-        "description": "<p>Schools can still receive accreditation \u2060from ABA, but may need alternative \u200baccreditors to receive federal student aid</p><p>The US Department of Education on Wednesday ended the \u2060American Bar Association\u2019s 74-year run as the federally recognized accreditor of US law schools after finding that i"
+        "date": "2026-12-15",
+        "description": "<p>NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety\">Burnham begins push for G20 deal on AI but says ge"
       },
       {
-        "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
-        "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
+        "title": "University\u2019s first \u2018micro-qualification\u2019 graduates: \u2018This sort of thing isn\u2019t usually for us\u2019",
+        "url": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
         "source": "The Guardian Education",
-        "date": "2026-12-09",
-        "description": "<p>National Audit Office says \u2018acute financial concerns\u2019 have left 15 institutions in danger of collapse within a year</p><p>Universities have been urged to be more transparent about their finances after spending watchdogs warned that 44,000 students in England are enrolled at 15 institutions at ris"
+        "date": "2026-12-15",
+        "description": "<p>Eleven women complete skills course taught in part of Bristol where few usually go on to higher education</p><p>Mak Minall, a 36-year-old mother of two, admitted she was suffering from an attack of impostor syndrome as she waited for her graduation ceremony on Monday in one of the University of B"
       },
       {
-        "title": "Counting the Cost of Ending In-State Tuition for Undocumented Students",
-        "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/14/cost-ending-state-tuition-noncitizens",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Counting the Cost of Ending In-State Tuition for Undocumented Students \n\n              \n\n\n      \nOlivia.sanchez\n\nMon, 12/14/2026 - 03:00 AM\n\nAdvocates believe that pricing undocumented students out of public, four-year colleges will affect institutions\u2019 enrollment, tuition revenue and campus morale."
+        "title": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work | Richard Blair",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/11/george-orwell-father-son-nineteen-eighty-four-gcse-english-curriculum",
+        "source": "The Guardian Education",
+        "date": "2026-12-11",
+        "description": "<p>Changes to the English GCSE will axe Orwell along with a host of 20th-century greats. But students need his values of clarity and honesty more than ever</p><p>Two weeks ago Lucy Powell, the education secretary, <a href=\"https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-a"
       },
       {
-        "title": "University of Minnesota Returns Land to Tribe",
-        "url": "https://www.insidehighered.com/news/governance/trustees-regents/2026/12/14/university-minnesota-returns-land-local-tribe",
+        "title": "Where FIRE and the AAUP Align on Academic Freedom",
+        "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
         "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "University of Minnesota Returns Land to Tribe\n\n              \n\n\n      \nSara Weissman\n\nMon, 12/14/2026 - 03:00 AM\n\nThe Fond du Lac Band says it\u2019s the biggest land return made by any university nationwide.\n  \n    Byline(s)\n          \n              Sara Weissman\n              \n      \n<span>University o"
+        "date": "2026-12-17",
+        "description": "Where FIRE and the AAUP Align on Academic Freedom\n\n              \n\n\n      \nEmma Whitford\n\nThu, 12/17/2026 - 03:00 AM\n\nThe new FIRE statement on academic freedom splits with the AAUP\u2019s legacy document in several key ways, including over tenure.\n  \n    Byline(s)\n          \n              Emma Whitford\n"
+      },
+      {
+        "title": "Chinese Universities Backed by Billionaires \u2018Not to Be Scoffed At\u2019",
+        "url": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "Chinese Universities Backed by Billionaires \u2018Not to Be Scoffed At\u2019\n\n              \n\n\n      \nSusan H. Greenberg\n\nThu, 12/17/2026 - 03:00 AM\n\nNew model of research-intensive institutions could prove to be a \u201cnew paradigm\u201d in China, but experts say success will depend on whether founders are committed "
+      },
+      {
+        "title": "Mansfield Campus Closure Vote Postponed After Governor Intervenes",
+        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/mansfield-closure-vote-postponed-after-governor-intervenes",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "Mansfield Campus Closure Vote Postponed After Governor Intervenes\n\n              \n\n\n      \nRyan Quinn\n\nThu, 12/17/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Ryan Quinn\n              \n      \n<span>Mansfield Campus Closure Vote Postponed After Governor Intervenes</span>\n\n            <"
       },
       {
         "title": "UK universities report a -12% decline in foreign enrolment for 2026/27",
@@ -161,29 +273,36 @@
         "source": "ICEF Monitor",
         "date": "2026-12-10",
         "description": "<p>New survey findings suggest that the UK government\u2019s stricter compliance metrics are undermining a major goal of its International Education Strategy: seeing more diversity in the countries from which UK universities recruit. BUILA\u2019s Annual Enrolment Survey for 2026/27 finds that responding inter"
-      },
-      {
-        "title": "New Zealand\u2019s international enrolment up 9% for year-to-date through August 2026",
-        "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
-        "source": "ICEF Monitor",
-        "date": "2026-12-10",
-        "description": "<p>New government data covering the January to August 2026 period shows a +9% average increase in foreign enrolments in New Zealand across universities, private training establishments (PTEs), schools, and polytechnics compared with January to August 2025. When full-year data is available, New Zeala"
       }
     ],
     "Learning Science & Design": [
       {
-        "title": "England Understands How Students Learn\u2014And Has the Results to Show It",
-        "url": "https://www.educationnext.org/england-understands-how-students-learn-and-has-the-results-to-show-it/",
-        "source": "Education Next",
-        "date": "2026-12-08",
-        "description": "<p>While Americans sleep on plummeting student achievement, their English cousins can claim one of the best education systems in the West</p>\n<p>The post <a href=\"https://www.educationnext.org/england-understands-how-students-learn-and-has-the-results-to-show-it/\">England Understands How Students Le"
+        "title": "Longitudinal insights into emotional engagement in student\u2013AI dialogues",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70108?af=R",
+        "source": "British Journal of Educational Technology",
+        "date": "2026-12-17",
+        "description": "British Journal of Educational Technology, EarlyView."
       },
       {
-        "title": "What Happens When Teachers Stop Trying to Look the Part?",
-        "url": "https://www.edsurge.com/news/what-happens-when-teachers-stop-trying-to-look-the-part",
+        "title": "Beyond role\u2010play: A data\u2010grounded cognitive LLM simulation to enhance teacher self\u2010efficacy in collaborative learning design",
+        "url": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70105?af=R",
+        "source": "British Journal of Educational Technology",
+        "date": "2026-12-17",
+        "description": "British Journal of Educational Technology, EarlyView."
+      },
+      {
+        "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
+        "url": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
         "source": "EdSurge",
-        "date": "2026-12-09",
-        "description": "Two teachers, a decade apart in their careers, on dropping the polished version of themselves in the classroom \u2014 and what their students gain when they do."
+        "date": "2026-12-17",
+        "description": "Assignments that stretch student thinking must change at the pace of technology."
+      },
+      {
+        "title": "New Research Reveals What It Really Takes to Reach Students and Families",
+        "url": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+        "source": "EdSurge",
+        "date": "2026-12-16",
+        "description": "Two conversations about the latest education research and the difference between sending something and making a real connection."
       },
       {
         "title": "Digest #187 Self-Regulated Learning",
@@ -191,6 +310,13 @@
         "source": "Learning Scientists",
         "date": "2026-12-11",
         "description": "I recently had two separate conversations with medical educators about \nself-regulated learning - one with a researcher looking at self-regulation \nin residents who receive performance feedback, and another looking to \ninform faculty who work with medical students in clinical settings about \nself-re"
+      },
+      {
+        "title": "Towards a Critical Pedagogy for AI Literacy",
+        "url": "https://arxiv.org/abs/2612.23202v1",
+        "source": "arXiv",
+        "date": "2026-12-14",
+        "description": "This paper interrogates the framing implicit in many undergraduate AI literacy curricula that increased AI adoption is inevitable and desirable. By repositioning these assumptions as explicit objects of discussion, we invite and seek to learn from the myriad viewpoints-held by students, educators, a"
       },
       {
         "title": "The Fast-Fooding of Mathematics Education",
@@ -202,28 +328,49 @@
     ],
     "Skills & Workforce Development": [
       {
-        "title": "Texas Is Paying Its Best Teachers Big Money to Stay in the Classroom",
-        "url": "https://www.educationnext.org/texas-is-paying-best-teachers-big-money-to-stay-in-classroom-merit-pay-program/",
-        "source": "Education Next",
-        "date": "2026-12-10",
-        "description": "<p>The state\u2019s merit-pay program is all carrots. And it\u2019s mostly working.</p>\n<p>The post <a href=\"https://www.educationnext.org/texas-is-paying-best-teachers-big-money-to-stay-in-classroom-merit-pay-program/\">Texas Is Paying Its Best Teachers Big Money to Stay in the Classroom</a> appeared first on"
-      },
-      {
-        "title": "The Advantages of Low-Stakes Networking",
-        "url": "https://www.insidehighered.com/opinion/career-advice/carpe-careers/2026/12/14/advantages-low-stakes-networking-opinion",
+        "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
+        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
         "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "The Advantages of Low-Stakes Networking\n\n              \n\n\n      \nElizabeth Redden\n\nMon, 12/14/2026 - 03:00 AM\n\nDon\u2019t wait until the end of your graduate program to start building your networking skills.\n  \n    Byline(s)\n          \n              Karen Friedlander\n              \n      \n<span>The Advan"
+        "date": "2026-12-17",
+        "description": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts\n\n              \n\n\n      \nKatherine Knott\n\nThu, 12/17/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Jessica Blake\n              \n      \n<span>AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts</span>\n\n            <di"
       },
       {
-        "title": "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis",
-        "url": "https://arxiv.org/abs/2612.14118v1",
-        "source": "arXiv",
-        "date": "2026-12-09",
-        "description": "Generative artificial intelligence (GenAI) is being implemented rapidly across education, yet the conditions supporting successful, responsible, and sustainable implementation remain fragmented. This study examines critical success factors (CSFs) in 78 educational GenAI implementation cases publishe"
+        "title": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
+        "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over\n\n              \n\n\n      \nsara.custer@in\u2026\n\nThu, 12/17/2026 - 03:00 AM\n\nThe research, teaching and people across the sector that turned a professional skeptic into a believer in 2026.\n  \n    Byline(s)\n          \n              Sara Cus"
+      },
+      {
+        "title": "The Year in Photos: 2026",
+        "url": "https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
+        "source": "Inside Higher Ed",
+        "date": "2026-12-17",
+        "description": "The Year in Photos: 2026\n\n              \n\n\n      \njustin.morriso\u2026\n\nThu, 12/17/2026 - 03:00 AM\n\nLooking back at the year through images that shaped it.\n  \n    Byline(s)\n          \n              IHE Staff\n              \n      \n<span>The Year in Photos: 2026</span>\n\n            <div class=\"field field-"
+      },
+      {
+        "title": "A glimpse into African students\u2019 approach to study abroad going into 2027",
+        "url": "https://monitor.icef.com/2026/12/a-glimpse-into-african-students-approach-to-study-abroad-going-into-2027/",
+        "source": "ICEF Monitor",
+        "date": "2026-12-10",
+        "description": "<p>QS expects outbound mobility from sub-Saharan Africa to grow by about +5% per year through the rest of the decade, which would see total outbound from the region grow from approximately 800,000 in 2024 to more than a million in 2030. This forecast is contained in QS\u2019s new Student Mobility and Mot"
+      },
+      {
+        "title": "New Zealand\u2019s international enrolment up 9% for year-to-date through August 2026",
+        "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
+        "source": "ICEF Monitor",
+        "date": "2026-12-10",
+        "description": "<p>New government data covering the January to August 2026 period shows a +9% average increase in foreign enrolments in New Zealand across universities, private training establishments (PTEs), schools, and polytechnics compared with January to August 2025. When full-year data is available, New Zeala"
       }
     ],
     "Research & Academic Papers": [
+      {
+        "title": "How Alabama Was the Proving Ground for the Southern Surge",
+        "url": "https://www.educationnext.org/how-alabama-was-proving-ground-for-southern-surge-boosted-literacy/",
+        "source": "Education Next",
+        "date": "2026-12-15",
+        "description": "<p>The state boosted literacy twice and was the model for Mississippi\u2019s \u201cmiracle\u201d</p>\n<p>The post <a href=\"https://www.educationnext.org/how-alabama-was-proving-ground-for-southern-surge-boosted-literacy/\">How Alabama Was the Proving Ground for the Southern Surge</a> appeared first on <a href=\"https"
+      },
       {
         "title": "This Is How to Talk About Research",
         "url": "https://www.educationnext.org/this-is-how-to-talk-about-research-education-scholarship-tom-kane/",
@@ -232,32 +379,25 @@
         "description": "<p>Want education scholarship to be taken seriously? Harvard\u2019s Tom Kane offers a good blueprint.</p>\n<p>The post <a href=\"https://www.educationnext.org/this-is-how-to-talk-about-research-education-scholarship-tom-kane/\">&lt;em&gt;This&lt;/em&gt; Is How to Talk About Research</a> appeared first on <a"
       },
       {
-        "title": "The Education Exchange: How the Charter Sector Ushered in a Second Harlem Renaissance",
-        "url": "https://www.educationnext.org/the-education-exchange-how-the-charter-sector-ushered-in-a-second-harlem-renaissance/",
-        "source": "Education Next",
-        "date": "2026-12-14",
-        "description": "<p>Paul E. Peterson interviews Mohit Karnani, Post Doctoral Researcher at the Program on Education Policy and Governance</p>\n<p>The post <a href=\"https://www.educationnext.org/the-education-exchange-how-the-charter-sector-ushered-in-a-second-harlem-renaissance/\">The Education Exchange: How the Chart"
+        "title": "Phone Bans Bring New Edtech Challenge for Administrators: What\u2019s the Best Way to Enforce the Rules?",
+        "url": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+        "source": "EdSurge",
+        "date": "2026-12-15",
+        "description": "Geofencing apps, signal-blocking bags and smart lockers promise ease, but most schools rely on cheaper, tech-free solutions."
       },
       {
-        "title": "How to Ruin a World-Class School System",
-        "url": "https://www.educationnext.org/how-to-ruin-a-world-class-school-system/",
-        "source": "Education Next",
-        "date": "2026-12-09",
-        "description": "<p>Britain\u2019s Labour government seems determined to unlearn the lessons of England\u2019s most conspicuous public policy success</p>\n<p>The post <a href=\"https://www.educationnext.org/how-to-ruin-a-world-class-school-system/\">How to Ruin a World-Class School System</a> appeared first on <a href=\"https://w"
+        "title": "A guide to boosting AI visibility for success in international student recruitment",
+        "url": "https://monitor.icef.com/2026/12/a-guide-to-boosting-ai-visibility-for-success-in-international-student-recruitment/",
+        "source": "ICEF Monitor",
+        "date": "2026-12-16",
+        "description": "<p>If your university or school has a good handle on Search Engine Optimisation (SEO), it already has a leg up in terms of online visibility. But SEO \u2013 which is related to how brands appear in Google rankings \u2013 isn\u2019t enough anymore. At least as important for institutions is appearing in Google\u2019s AI "
       },
       {
-        "title": "Meet Skydive",
-        "url": "https://openai.com/index/meet-skydive",
-        "source": "OpenAI News",
-        "date": "2026-12-14",
-        "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-      },
-      {
-        "title": "The Overlooked Work of Suicide Postvention",
-        "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/14/overlooked-work-suicide-postvention",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "The Overlooked Work of Suicide Postvention\n\n              \n\n\n      \nJoshua.Bay\n\nMon, 12/14/2026 - 03:00 AM\n\nA partnership between the University of Tennessee System and The Jed Foundation aims to strengthen support across five campuses following suicide loss.\n  \n    Byline(s)\n          \n            "
+        "title": "Social media forum Reddit increasingly influential on study abroad decisions",
+        "url": "https://monitor.icef.com/2026/12/social-media-forum-reddit-increasingly-influential-on-study-abroad-decisions/",
+        "source": "ICEF Monitor",
+        "date": "2026-12-10",
+        "description": "<p>Last week, we explored the implications of marketing guru Marty Neumeier\u2019s famous assertion \u2013 \u201cYour brand isn\u2019t what you say it is. It\u2019s what they [other people] say it is.\u201d The idea, which Neumeier explored in his 2003 book The Brand Gap, is especially relevant in the context of one of the faste"
       },
       {
         "title": "Training the next Olmo with Google Cloud TPUs",
@@ -267,21 +407,35 @@
         "description": ""
       },
       {
-        "title": "AI Graduated College for Me",
-        "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
-        "source": "Hacker News",
-        "date": "2026-12-15",
-        "description": "19 points, 4 comments on Hacker News"
-      },
-      {
         "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
         "url": "https://www.anthropic.com/news/risk-report-updates",
         "source": "Hacker News",
-        "date": "2026-12-15",
-        "description": "127 points, 111 comments on Hacker News"
+        "date": "2026-12-17",
+        "description": "127 points, 112 comments on Hacker News"
       }
     ],
     "Industry & Competitor News": [
+      {
+        "title": "The Top 20 Education Next Articles of 2026",
+        "url": "https://www.educationnext.org/top-20-education-next-articles-2026/",
+        "source": "Education Next",
+        "date": "2026-12-17",
+        "description": "<p>\u201cTechlash\u201d in classrooms, exposing inane edu-fads, and rediscovering what works well in education draw readers\u2019 interest</p>\n<p>The post <a href=\"https://www.educationnext.org/top-20-education-next-articles-2026/\">The Top 20 &lt;em&gt;Education Next&lt;/em&gt; Articles of 2026</a> appeared first "
+      },
+      {
+        "title": "The Education Exchange: How the Charter Sector Ushered in a Second Harlem Renaissance",
+        "url": "https://www.educationnext.org/the-education-exchange-how-the-charter-sector-ushered-in-a-second-harlem-renaissance/",
+        "source": "Education Next",
+        "date": "2026-12-14",
+        "description": "<p>Paul E. Peterson interviews Mohit Karnani, Post Doctoral Researcher at the Program on Education Policy and Governance</p>\n<p>The post <a href=\"https://www.educationnext.org/the-education-exchange-how-the-charter-sector-ushered-in-a-second-harlem-renaissance/\">The Education Exchange: How the Chart"
+      },
+      {
+        "title": "\ud83d\udea8 The cyber siren",
+        "url": "https://www.exponentialview.co/p/the-cyber-siren",
+        "source": "Azeem Azhar (Exponential View)",
+        "date": "2026-12-16",
+        "description": "Day 2 after a major intrusion worries me"
+      },
       {
         "title": "\ud83d\udd25 The bad news years of artificial intelligence",
         "url": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes",
@@ -290,18 +444,39 @@
         "description": "AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence."
       },
       {
-        "title": "How to Use Claude for Stock Research: From Basic Questions to Deep Financial Analysis",
-        "url": "https://www.ai-supremacy.com/p/how-to-use-claude-for-stock-research-financial-analysis-prompts-ai-tools-2026",
+        "title": "The End of the AI Optimism",
+        "url": "https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism",
         "source": "Michael Spencer (AI Supremacy)",
-        "date": "2026-12-09",
-        "description": "Here&#8217;s what an investment research team looks like with Claude:"
+        "date": "2026-12-11",
+        "description": "Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down."
+      },
+      {
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "source": "OpenAI News",
+        "date": "2026-12-14",
+        "description": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>"
       },
       {
         "title": "Is insurance the answer?",
         "url": "https://openai.com/index/is-insurance-the-answer",
         "source": "OpenAI News",
         "date": "2026-12-14",
-        "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+        "description": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>"
+      },
+      {
+        "title": "7 Lessons Sesame Street Taught Me About Building Apps for Children",
+        "url": "https://blog.khanacademy.org/sesame-street-lessons-kids-apps/",
+        "source": "Khan Academy Blog",
+        "date": "2026-12-15",
+        "description": "<p>By Caroline Hu Flexer, Co-Founder, Khan Academy Kids I grew up in the \u201970s with Sesame Street on ... <a class=\"read-more\" href=\"https://blog.khanacademy.org/sesame-street-lessons-kids-apps/\" title=\"7 Lessons Sesame Street Taught Me About Building Apps for Children\">Read more</a></p>\n<p>The post <"
+      },
+      {
+        "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
+        "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
+        "source": "The Guardian Education",
+        "date": "2026-12-15",
+        "description": "<p>Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boy</p><p>The international childcare provider Bright Horizons funded the criminal defence of two men accused of sexually abusing children in its n"
       },
       {
         "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
@@ -325,11 +500,11 @@
         "description": "<p>\u2018Incredible wins\u2019 for student campaigns as survey finds most institutions have committed to divest from big oil</p><p>A growing number of UK universities have cut ties with fossil fuel companies in the past 12 months, banning them from recruitment fairs and refusing to advertise roles in the indu"
       },
       {
-        "title": "Experts alarmed over Harvard manager\u2019s \u2018propaganda\u2019 role for Rwanda-backed rebel movement",
-        "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+        "title": "Ignore the brickbats: gen Z is the most maligned generation \u2013 yet it offers the most hope for all our futures | Polly Toynbee",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/15/gen-z-maligned-generation-employers-britain",
         "source": "The Guardian Education",
-        "date": "2026-12-09",
-        "description": "<p>Bojana Coulibaly\u2019s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university</p><p><em><strong>This story was supported by the Pulitzer Center</strong>.</em></p><p><a href=\"ht"
+        "date": "2026-12-15",
+        "description": "<p>Mocked by their elders, shunned by employers \u2013 the young are blamed for all the ills of a Britain they didn\u2019t create. They deserve better</p><p>Since the dawn of time, old (but not necessarily wise) people have believed that the next generation is taking civilisation to hell in a handcart. Young "
       },
       {
         "title": "The end of primary school brings home the hardest lesson of parenting: you don\u2019t get to do it all again | Myke Bartlett",
@@ -346,59 +521,17 @@
         "description": "<p>A shake-up of English literature reading lists is overdue. But teachers need time and resources not recommendations</p><p>So much has changed about being 16 from 40 years ago, but not what pupils must read at school. Some teenagers today are studying the same set texts as their parents did. An In"
       },
       {
-        "title": "My father, George Orwell, knew how to defeat misinformation. Of course young people should study his work | Richard Blair",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/11/george-orwell-father-son-nineteen-eighty-four-gcse-english-curriculum",
-        "source": "The Guardian Education",
-        "date": "2026-12-11",
-        "description": "<p>Changes to the English GCSE will axe Orwell along with a host of 20th-century greats. But students need his values of clarity and honesty more than ever</p><p>Two weeks ago Lucy Powell, the education secretary, <a href=\"https://www.theguardian.com/books/2026/dec/02/animal-farm-lord-of-the-flies-a"
-      },
-      {
-        "title": "The Guardian view on vocational GCSEs: new qualifications must lead to good jobs | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/10/the-guardian-view-on-vocational-gcses-new-qualifications-must-lead-to-good-jobs",
-        "source": "The Guardian Education",
-        "date": "2026-12-10",
-        "description": "<p>Lucy Powell will need to learn from the past to make her technical education plans for England work</p><p>Kemi Badenoch\u2019s response to the <a href=\"https://www.theguardian.com/commentisfree/2026/dec/07/labour-education-plan-england-children-teacher-schools-exam\">education reforms</a> announced las"
-      },
-      {
-        "title": "Hey, How Can I Make $800K as an Adjunct?",
-        "url": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Hey, How Can I Make $800K as an Adjunct?\n\n              \n\n\n      \nElizabeth Redden\n\nMon, 12/14/2026 - 09:35 AM\n\nI was outraged by the professor who made nearly $800,000. Then I wanted to know her secret.\n  \n    Byline(s)\n          \n              Jennifer Kady Stanton\n              \n      \n<span>Hey,"
-      },
-      {
-        "title": "Penn State Sells 3 Campuses for $1 Each",
-        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/penn-state-sells-3-campuses-1-each",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Penn State Sells 3 Campuses for $1 Each\n\n              \n\n\n      \nSusan H. Greenberg\n\nMon, 12/14/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Susan H. Greenberg\n              \n      \n<span>Penn State Sells 3 Campuses for $1 Each</span>\n\n            <div class=\"field field--name-field-f"
-      },
-      {
-        "title": "Notes on the Middle States Conference: Looking a Little Lost",
-        "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/14/notes-middle-states-conference",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Notes on the Middle States Conference: Looking a Little Lost\n\n              \n\n\n      \nSara Brady\n\nMon, 12/14/2026 - 03:00 AM\n\nAccreditors are under fire from the current administration, and the way forward isn\u2019t obvious.\n  \n    Byline(s)\n          \n              Matt Reed\n              \n      \n<span"
-      },
-      {
-        "title": "Congress Blocks OMB Grant Rule Again",
-        "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "Congress Blocks OMB Grant Rule Again\n\n              \n\n\n      \nKatherine Knott\n\nMon, 12/14/2026 - 03:00 AM\n\n\n  \n    Byline(s)\n          \n              Katherine Knott\n              \n      \n<span>Congress Blocks OMB Grant Rule Again</span>\n\n            <div class=\"field field--name-field-featured-imag"
-      },
-      {
-        "title": "The Year of the Higher Ed Cyber Hack",
-        "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
-        "source": "Inside Higher Ed",
-        "date": "2026-12-14",
-        "description": "The Year of the Higher Ed Cyber Hack\n\n              \n\n\n      \nkathryn.palmer\u2026\n\nMon, 12/14/2026 - 03:00 AM\n\nIncreasingly sophisticated artificial intelligence tools have lowered the skill level required to hack systems that support higher education. One expert calls it \u201cthe tip of the iceberg.\u201d\n  \n  "
+        "title": "AI Graduated College for Me",
+        "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+        "source": "Hacker News",
+        "date": "2026-12-17",
+        "description": "24 points, 4 comments on Hacker News"
       },
       {
         "title": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic\u2019s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement.",
         "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
         "source": "Anthropic News",
-        "date": "2026-12-15",
+        "date": "2026-12-17",
         "description": "Latest news and announcements from Anthropic"
       }
     ]
